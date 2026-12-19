@@ -1,6 +1,7 @@
 """Build a deck: python3 build.py DECK.py --theme ember --out OUTDIR [--font-urls urls.json]
 Writes OUTDIR/project/ (Slides artifact files), OUTDIR/preview/*.html (local preview) and OUTDIR/<title>.pptx."""
 import argparse,os,sys,json,datetime,importlib.util
+from pathlib import Path
 ap=argparse.ArgumentParser();ap.add_argument('deck');ap.add_argument('--theme',default='ember');ap.add_argument('--out',required=True);ap.add_argument('--font-urls');ap.add_argument('--no-pptx',action='store_true')
 ARGS=ap.parse_args();os.environ['VFS_THEME']=ARGS.theme;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from engine import *
@@ -26,7 +27,7 @@ seen=set();ff=''
 for role in('heading','display','body','mono'):
     f=THEME['fonts'][role]
     if f['file'] in seen: continue
-    seen.add(f['file']);ff+=f"@font-face{{font-family:'{f['family']}';font-weight:{f['weight']};{'font-style:italic;' if 'italic' in f['file'] else ''}src:url({FD}{f['file']})}}"
+    seen.add(f['file']);ff+=f"@font-face{{font-family:'{f['family']}';font-weight:{f['weight']};{'font-style:italic;' if 'italic' in f['file'] else ''}src:url({Path(FD,f['file']).resolve().as_uri()})}}"
 for s in D: open(f'{O}/preview/{s.id}.html','w').write(f'<!doctype html><meta charset=utf-8><style>{ff}body{{margin:0}}section{{width:1920px;height:1080px}}aside{{display:none}}{css}</style>'+html[s.id])
 if missing: print('NOTE: no web source for fonts',missing,'- upload them and pass --font-urls, or the live deck falls back to Arial')
 print('slides',len(D),'elements',[len(s.e) for s in D])

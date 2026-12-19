@@ -25,7 +25,7 @@ for k,role in (('O','heading'),('D','display')):
 _f={}
 def font(w):
     if w not in _f:
-        T=TTFont(FD+FAM[w][0]);T.flavor=None;p=os.path.join(__import__('tempfile').gettempdir(),f'vfs-{FAM[w][0]}.ttf');T.save(p);_f[w]=(T,T.getGlyphSet(),hb.Font(hb.Face(hb.Blob.from_file_path(p))))
+        T=TTFont(FD+FAM[w][0]);T.flavor=None;d=__import__('io').BytesIO();T.save(d);_f[w]=(T,T.getGlyphSet(),hb.Font(hb.Face(hb.Blob(d.getvalue()))))
     return _f[w]
 def shape(t,w,ls=0):
     T,gs,f=font(w);b=hb.Buffer();b.add_str(t);b.guess_segment_properties();hb.shape(f,b,{'kern':True,'liga':ls==0});x=0;o=[];names=T.getGlyphOrder()
