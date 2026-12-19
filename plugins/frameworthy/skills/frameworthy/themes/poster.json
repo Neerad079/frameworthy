@@ -1,0 +1,50 @@
+{
+  "name": "Poster",
+  "mood": "Bottle-green ground, bone text, a soft pink accent. Giant words cropped by the edge. For launches and talks that need energy.",
+  "colors": {
+    "bg": "#0e2a22",
+    "text": "#efe9dc",
+    "panel": "#143a2f",
+    "muted": "#a9b8ae",
+    "line": "#24493d",
+    "accent": "#ff9fb8",
+    "tint": "#1a4337",
+    "accent_text": "#ff9fb8",
+    "on_accent": "#0e2a22"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Rubik",
+      "file": "Rubik-800.woff2",
+      "weight": 800,
+      "google": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800;900"
+    },
+    "display": {
+      "family": "Rubik",
+      "file": "Rubik-900.woff2",
+      "weight": 900,
+      "google": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800;900"
+    },
+    "body": {
+      "family": "Rubik",
+      "file": "Rubik-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800;900"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "file": "JetBrainsMono-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=JetBrains+Mono"
+    }
+  },
+  "shadow": 0,
+  "signature": "poster",
+  "motion": "One signature move per slide, big and slow; everything else holds still.",
+  "dark": true,
+  "heading_lh": 1.05,
+  "display_lh": 0.9,
+  "id": "poster",
+  "from": "One idea, every frame a poster: a huge cropped word and one move per slide",
+  "skill": "awwwards"
+}

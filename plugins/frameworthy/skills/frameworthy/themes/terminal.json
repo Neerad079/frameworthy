@@ -1,0 +1,48 @@
+{
+  "name": "Terminal",
+  "mood": "Deep green-black, hairline grid, one acid-lime signal colour. Reads like a well-built instrument panel. For technical and engineering talks.",
+  "colors": {
+    "bg": "#0f1513",
+    "text": "#e8efe9",
+    "panel": "#16201c",
+    "muted": "#93a39a",
+    "line": "#26332d",
+    "accent": "#c8f135",
+    "tint": "#1b2a1d",
+    "accent_text": "#c8f135",
+    "on_accent": "#0f1513"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Geist",
+      "file": "Geist-600.woff2",
+      "weight": 600,
+      "google": "https://fonts.googleapis.com/css2?family=Geist:wght@400;600"
+    },
+    "display": {
+      "family": "Geist Mono",
+      "file": "GeistMono-700.woff2",
+      "weight": 700,
+      "google": "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700"
+    },
+    "body": {
+      "family": "Geist",
+      "file": "Geist-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=Geist:wght@400;600"
+    },
+    "mono": {
+      "family": "Geist Mono",
+      "file": "GeistMono-500.woff2",
+      "weight": 500,
+      "google": "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700"
+    }
+  },
+  "shadow": 0,
+  "signature": "grid",
+  "motion": "Lines draw themselves; data packets travel along them. Short, linear, exact.",
+  "dark": true,
+  "id": "terminal",
+  "from": "Precision and restraint: hairline grid, exact type, one signal colour",
+  "skill": "impeccable"
+}

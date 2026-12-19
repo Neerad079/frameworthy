@@ -1,0 +1,48 @@
+{
+  "name": "Lamp",
+  "mood": "Near-black ground split by one bright yellow field. Huge condensed capitals. Loud, confident, built for a stage.",
+  "colors": {
+    "bg": "#15130e",
+    "text": "#f6f1e4",
+    "panel": "#2e2a20",
+    "muted": "#bdb5a1",
+    "line": "#3a352a",
+    "accent": "#ffc21a",
+    "tint": "#2e2a20",
+    "accent_text": "#ffc21a",
+    "on_accent": "#15130e"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Big Shoulders Display",
+      "file": "BigShouldersDisplay-800.woff2",
+      "weight": 800
+    },
+    "display": {
+      "family": "Big Shoulders Display",
+      "file": "BigShouldersDisplay-900.woff2",
+      "weight": 900
+    },
+    "body": {
+      "family": "Host Grotesk",
+      "file": "HostGrotesk-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;600"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "file": "JetBrainsMono-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=JetBrains+Mono"
+    }
+  },
+  "shadow": 0,
+  "signature": "split",
+  "motion": "The yellow field slides and reshapes between slides. Words fly in from opposite sides and meet at the line.",
+  "dark": true,
+  "heading_lh": 1.0,
+  "display_lh": 0.95,
+  "id": "lamp",
+  "from": "A split field: the accent half carries the signature moment, motion runs from the dark side to the light",
+  "skill": "awwwards"
+}

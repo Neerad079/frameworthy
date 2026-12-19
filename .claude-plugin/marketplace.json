@@ -1,0 +1,11 @@
+{
+  "name": "frameworthy",
+  "owner": { "name": "Neerad S Ramesh" },
+  "plugins": [
+    {
+      "name": "frameworthy",
+      "source": "./plugins/frameworthy",
+      "description": "Makes presentations that show instead of tell: five design templates, then an animated deck and a native PowerPoint file."
+    }
+  ]
+}

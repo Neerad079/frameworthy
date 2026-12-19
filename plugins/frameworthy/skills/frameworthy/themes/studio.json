@@ -1,0 +1,50 @@
+{
+  "name": "Studio",
+  "mood": "Clean off-white, near-black ink, one cobalt accent, soft panels. Looks like a polished product. For demos, SaaS and dashboards.",
+  "colors": {
+    "bg": "#f7f7f4",
+    "text": "#17181c",
+    "panel": "#fdfdfb",
+    "muted": "#5f6168",
+    "line": "#e1e1dc",
+    "accent": "#2f5bff",
+    "tint": "#e8edff",
+    "accent_text": "#2340c9",
+    "on_accent": "#fdfdfb"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Overpass",
+      "file": "Overpass-800.woff2",
+      "weight": 800,
+      "google": "https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800"
+    },
+    "display": {
+      "family": "Overpass",
+      "file": "Overpass-800.woff2",
+      "weight": 800,
+      "google": "https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800"
+    },
+    "body": {
+      "family": "Overpass",
+      "file": "Overpass-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "file": "JetBrainsMono-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=JetBrains+Mono"
+    }
+  },
+  "shadow": 0,
+  "signature": "cards",
+  "motion": "Interface-like: cards rise, a cursor clicks, states change. Quick and smooth.",
+  "dark": false,
+  "heading_lh": 1.15,
+  "display_lh": 1.0,
+  "id": "studio",
+  "from": "A product system written down as roles and rules: cards, interface pieces, one cobalt accent",
+  "skill": "awesome-design-md"
+}

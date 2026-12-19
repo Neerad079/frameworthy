@@ -1,0 +1,10 @@
+python-pptx>=1.0
+fonttools>=4.50
+brotli
+skia-pathops>=0.8
+uharfbuzz>=0.39
+numpy
+scipy
+lxml
+playwright
+Pillow

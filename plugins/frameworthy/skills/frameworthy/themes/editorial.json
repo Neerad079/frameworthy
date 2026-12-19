@@ -1,0 +1,49 @@
+{
+  "name": "Editorial",
+  "mood": "Cream paper, deep oxblood, a literary serif at large sizes. Every slide reads like a magazine spread. For stories, research and pitches with photos.",
+  "colors": {
+    "bg": "#f5f1ea",
+    "text": "#211c18",
+    "panel": "#fbf8f3",
+    "muted": "#6e645a",
+    "line": "#ddd3c6",
+    "accent": "#8c2f39",
+    "tint": "#efe2de",
+    "accent_text": "#8c2f39",
+    "on_accent": "#fbf8f3"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Newsreader",
+      "file": "Newsreader-500.woff2",
+      "weight": 500,
+      "google": "https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;1,400"
+    },
+    "display": {
+      "family": "Newsreader",
+      "file": "Newsreader-400-italic.woff2",
+      "weight": 400
+    },
+    "body": {
+      "family": "Rubik",
+      "file": "Rubik-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;600"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "file": "JetBrainsMono-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=JetBrains+Mono"
+    }
+  },
+  "shadow": 0,
+  "signature": "editorial",
+  "motion": "Slow fades and gentle rises, like turning a page. One moving element per slide at most.",
+  "dark": false,
+  "heading_lh": 1.15,
+  "display_lh": 1.0,
+  "id": "editorial",
+  "from": "Content first and picture led: a literary serif, real images, plain words",
+  "skill": "taste-skill"
+}

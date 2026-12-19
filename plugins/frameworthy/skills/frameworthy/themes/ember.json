@@ -1,0 +1,48 @@
+{
+  "name": "Ember",
+  "mood": "Warm paper, black ink, one hot orange. Pixel numerals and boxes with hard offset shadows. Feels like a well-made field manual.",
+  "colors": {
+    "bg": "#f2efe8",
+    "text": "#1c1a16",
+    "panel": "#faf8f2",
+    "muted": "#6f6a5c",
+    "line": "#dfd9cc",
+    "accent": "#ff6b1a",
+    "tint": "#f3e7dc",
+    "accent_text": "#a83d00",
+    "on_accent": "#1c1a16"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Outfit",
+      "file": "Outfit-600.woff2",
+      "weight": 600,
+      "google": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;600"
+    },
+    "display": {
+      "family": "Doto",
+      "file": "Doto-900.woff2",
+      "weight": 900,
+      "google": "https://fonts.googleapis.com/css2?family=Doto:wght@900"
+    },
+    "body": {
+      "family": "Outfit",
+      "file": "Outfit-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;600"
+    },
+    "mono": {
+      "family": "Space Mono",
+      "file": "SpaceMono-400.woff2",
+      "weight": 400,
+      "google": "https://fonts.googleapis.com/css2?family=Space+Mono"
+    }
+  },
+  "shadow": 10,
+  "signature": "pixel",
+  "motion": "Squares assemble, scatter and re-form. Hard wipes. Nothing bounces.",
+  "dark": false,
+  "id": "ember",
+  "from": "The signature look (your template 6): pixel squares that assemble, offset shadows, orange on paper",
+  "skill": "all four"
+}
